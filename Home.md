@@ -6,16 +6,20 @@ Därför typen av vad den hemsida ska vara så tror jag att målgruppen kommer v
 Personas
 
 Edvin Ekman
+
 ![](https://s3.amazonaws.com/uifaces/faces/twitter/rem/128.jpg)
 
 
 Ella Wisell
+
 ![](https://s3.amazonaws.com/uifaces/faces/twitter/adellecharles/128.jpg)
 
 
 Casper Strand
+
 ![](https://s3.amazonaws.com/uifaces/faces/twitter/fran6/128.jpg)
 
 
 Victoria Skog
+
 ![](https://s3.amazonaws.com/uifaces/faces/twitter/ladylexy/128.jpg)
