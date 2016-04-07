@@ -9,6 +9,8 @@ Edvin Ekman
 
 ![](https://s3.amazonaws.com/uifaces/faces/twitter/rem/128.jpg)
 
+28år gammal med en Oscar 2år och andra ungen på väg. Edvin bor i ett hus på Hisingen med gott om plats men han jobbar i centrum som mäklare. Men för att hans jobb tvingar honom att röra sig mycket mellan olika kunder som han måste hålla koll på. Detta i kombination att Oscar går på dagis och Frun inte kan göra så mycket ärenden med graviditeten gör att Edvin måste handla hämta Oscar och hålla koll på klienterna gör att det blir mycket att komma ihåg. Därför behöver han något ställe att hålla koll på allt detta. 
+
 
 Ella Wisell
 
