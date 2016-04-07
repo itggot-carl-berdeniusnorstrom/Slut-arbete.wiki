@@ -9,14 +9,14 @@ Edvin Ekman
 
 ![](https://s3.amazonaws.com/uifaces/faces/twitter/rem/128.jpg)
 
-28år gammal med en Oscar 2år och andra ungen på väg. Edvin bor i ett hus på Hisingen med gott om plats men han jobbar i centrum som mäklare. Men för att hans jobb tvingar honom att röra sig mycket mellan olika kunder som han måste hålla koll på. Detta i kombination att Oscar går på dagis och Frun inte kan göra så mycket ärenden med graviditeten gör att Edvin måste handla hämta Oscar och hålla koll på klienterna gör att det blir mycket att komma ihåg. Därför behöver han något ställe att hålla koll på allt detta. 
+28år gammal med en Oscar 2år och andra ungen på väg. Edvin bor i ett hus på Hisingen med gott om plats men han jobbar i centrum som mäklare. Men för att hans jobb tvingar honom att röra sig mycket mellan olika kunder som han måste hålla koll på. Detta i kombination att Oscar går på dagis och Frun inte kan göra så mycket ärenden med graviditeten gör att Edvin måste handla hämta Oscar och hålla koll på klienterna gör att det blir mycket att komma ihåg. Därför behöver han något ställe att hålla koll på allt detta som tex våran to do list.
 
 
 Ella Wisell
 
 ![](https://s3.amazonaws.com/uifaces/faces/twitter/adellecharles/128.jpg)
 
-
+41år gammal Ella har 2 ungar Erik 9år och 13 Elsa Hon är ensam stående mamma som bor i centraka Göteborg och jobbar fulltid som marknads ansvarig för ett lokalt it företag i Göteborg. Men för att hon är ensam så måste hon ta hand om allt som skjuts till träning och in handling av matvaror. Detta betyder att hon behöver skriva ner listor på vad hon ska handla eller komma ihåg att ta med till tränigen. Elsa är gammal nog att åka sjäv men erik behöver hjälp av sin mamma med läxor osv.
 Casper Strand
 
 ![](https://s3.amazonaws.com/uifaces/faces/twitter/fran6/128.jpg)
