@@ -22,9 +22,13 @@ Casper Strand
 
 ![](https://s3.amazonaws.com/uifaces/faces/twitter/fran6/128.jpg)
 
-
+Casper är 49år gift och har två barn Jan och Ulf 16år. Familjen bor i Kungälv men barnen studera inne i Göteborg och Casper jobbar i Kungälv med Göteborgs kakor med mänskliga resurser. Efter jobbet brukar Casper gymma eller konditions träna. Förutom detta så spelar han guitar och piano. Barnen spelar också instrument men även i stor band. Allt detta gör att det är många aktiviteter för familjen och spelningar de måste hålla reda på. Detta gör att Casper vill ha en platform som de kan samla alla aktiviteter och sysslor på där det alla har samma inloggning men olika profiler som kan lägga in to do listor och kan markeras vem som gjort färdigt dem.
 
 
 Victoria Skog
 
 ![](https://s3.amazonaws.com/uifaces/faces/twitter/ladylexy/128.jpg)
+
+Victoria är nybliven mamma för lilla Sofia och just nu är hon mamma ledig hemma i lägenheten i Möndal. Men just nu har hon väldigt mycket att göra med den ny bebisen mellan sjukhus besök inhandling och familjeträffar så måste hon kunna organisera allt detta på ett effektivt sätt. Med olika listor för olika sysslor och vad hon ska göra inom dessa sysslor.
+
+Victoria är en väldigt organiserad person i vanliga fall men hon var inte förbered med hur mycket det skulle vara med lilla Sofia. Förutom sitt barn bruka Victoria jobba på ett bank kontor som chef över en sektor. Men som fritids intressen är att sy och spela trummor som har hamnat på bak kanten nu på senaste men hoppas kunna göra det igen efter hon organiserat upp allt igen.
