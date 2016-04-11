@@ -16,7 +16,7 @@ Ella Wisell
 
 ![](https://s3.amazonaws.com/uifaces/faces/twitter/adellecharles/128.jpg)
 
-41år gammal Ella har 2 ungar Erik 9år och 13 Elsa Hon är ensam stående mamma som bor i centrala Göteborg och jobbar fulltid som marknads ansvarig för ett lokalt it företag i Göteborg. Men för att hon är ensam så måste hon ta hand om allt som skjuts till träning och in handling av matvaror. Detta betyder att hon behöver skriva ner listor på vad hon ska handla eller komma ihåg att ta med till träningen. Elsa är gammal nog att åka själv men Erik behöver hjälp av sin mamma med läxor och sjuts till aktiveteter. Men eftersom det blir så mycekt att göra bland syslor och ungar och nu när Elsa är gammal nog att börja hjälp till hemma så behöver Ella en ställe där hon kan sriva upp allt som måste göras. Ella vill också kunna dela det med sina ungar så hon vet vem som gjort vad.
+41år gammal Ella har 2 ungar Erik 9år och 13 Elsa Hon är ensam stående mamma som bor i centrala Göteborg och jobbar fulltid som marknads ansvarig för ett lokalt it företag i Göteborg. Men för att hon är ensam så måste hon ta hand om allt som skjuts till träning och in handling av matvaror. Detta betyder att hon behöver skriva ner listor på vad hon ska handla eller komma ihåg att ta med till träningen. Elsa är gammal nog att åka själv men Erik behöver hjälp av sin mamma med läxor och skjuts till aktiviteter. Men eftersom det blir så mycket att göra bland sysslor och ungar och nu när Elsa är gammal nog att börja hjälp till hemma så behöver Ella en ställe där hon kan skriva upp allt som måste göras. Ella vill också kunna dela det med sina ungar så hon vet vem som gjort vad.
 
 Casper Strand
 
@@ -35,3 +35,11 @@ Victoria är en väldigt organiserad person i vanliga fall men hon var inte för
 
 
 Senarios
+
+1. Edvin har precis blivit klar med en arbetsdag och fått ett sms av frun med köplista så Edvin loggar in på sitt konto på ToDo-List och skapar listan inköp och lägger in dem saker han måste köpa men lägger att den ska vara högsta näst högsta prioritering efter att hämtat Oscar på dagis. Så Edvin hämtar Oscar och sedan klickar att han är klar med detta då säger ToDo-List att han ska åka till Ica och handla.
+
+2.Ella har precis kommit hem efter en jobbig arbetsdag och börjar göra middag för innan Eriks training vilket ett mail på minner henne om. Men när och ropar på Erik kommer han ner och säger att han är sjuk Ella checkar om det är sant och märker att Erik har feber så skickar honom i säng. Därefter loggar hon in på ToDo-List och tar bort Eriks training lista och ser att nästa sak hon måste göra är att städa garaget.
+
+3.Caspers söner är tillräckligt gamla nu att hjälpa till med städningen, tvättningen och matlagningen. Så Casper går in på ToDo-List med Ulf och Jan och klickar på inställnings knappen i hörnet och klickar på skapa ny profil på inloggning dem skapar två barn profiler en för Ulf och en för Jan så nu kan dem lägga in listor och klicka att dem gjort färdigt listor också. Så om dem gör klart någon syssla så trycker dem i det så ser Casper.
+
+4.Victoria har hört från en vän om ToDo-List och just nu är det väldigt stressigt för henne med den ny födda bäbisen. Hon går in på hemsidan och trycker in skapa nytt konto hon skriver in namn, efter namn, mail, lösenord, ålder och att det är ok att skicka påminnelse mail. Därefter skapar hon sin profil och börjar skapa listor i den. Hon börjar skapa inköpslistor, städlistor, aktivitet listor och påminnelser om att träna. Victoria blir väldigt nöjd med det hon lyckats göra och börjar slappa av.    
