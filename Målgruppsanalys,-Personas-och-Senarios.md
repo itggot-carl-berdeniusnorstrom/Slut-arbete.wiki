@@ -36,7 +36,7 @@ Victoria är en väldigt organiserad person i vanliga fall men hon var inte för
 
 Senarios
 
-1. Edvin har precis blivit klar med en arbetsdag och fått ett sms av frun med köplista så Edvin loggar in på sitt konto på ToDo-List och skapar listan inköp och lägger in dem saker han måste köpa men lägger att den ska vara högsta näst högsta prioritering efter att hämtat Oscar på dagis. Så Edvin hämtar Oscar och sedan klickar att han är klar med detta då säger ToDo-List att han ska åka till Ica och handla.
+1.Edvin har precis blivit klar med en arbetsdag och fått ett sms av frun med köplista så Edvin loggar in på sitt konto på ToDo-List och skapar listan inköp och lägger in dem saker han måste köpa men lägger att den ska vara högsta näst högsta prioritering efter att hämtat Oscar på dagis. Så Edvin hämtar Oscar och sedan klickar att han är klar med detta då säger ToDo-List att han ska åka till Ica och handla.
 
 2.Ella har precis kommit hem efter en jobbig arbetsdag och börjar göra middag för innan Eriks training vilket ett mail på minner henne om. Men när och ropar på Erik kommer han ner och säger att han är sjuk Ella checkar om det är sant och märker att Erik har feber så skickar honom i säng. Därefter loggar hon in på ToDo-List och tar bort Eriks training lista och ser att nästa sak hon måste göra är att städa garaget.
 
