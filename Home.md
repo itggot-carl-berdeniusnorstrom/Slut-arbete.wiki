@@ -32,3 +32,6 @@ Victoria Skog
 Victoria är nybliven mamma för lilla Sofia och just nu är hon mamma ledig hemma i lägenheten i Möndal. Men just nu har hon väldigt mycket att göra med den ny bebisen mellan sjukhus besök inhandling och familjeträffar så måste hon kunna organisera allt detta på ett effektivt sätt. Med olika listor för olika sysslor och vad hon ska göra inom dessa sysslor.
 
 Victoria är en väldigt organiserad person i vanliga fall men hon var inte förbered med hur mycket det skulle vara med lilla Sofia. Förutom sitt barn bruka Victoria jobba på ett bank kontor som chef över en sektor. Men som fritids intressen är att sy och spela trummor som har hamnat på bak kanten nu på senaste men hoppas kunna göra det igen efter hon organiserat upp allt igen.
+
+
+Senarios
